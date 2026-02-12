@@ -1,0 +1,32 @@
+2026-02-12 09:42:00,482 [INFO] Starting Lab 1 application...
+2026-02-12 09:42:00,482 [INFO] Running business logic...
+2026-02-12 09:42:00,482 [ERROR] Division by zero detected!
+2026-02-12 09:42:00,483 [ERROR] Critical error in business_logic
+Traceback (most recent call last):
+  File "C:\Users\Pratik patil\OneDrive\Documents\lab1_github_actions_docker_email\app.py", line 20, in business_logic
+    raise ValueError("y must not be zero")
+ValueError: y must not be zero
+2026-02-12 09:42:00,498 [ERROR] Application crashed with error:
+Traceback (most recent call last):
+  File "C:\Users\Pratik patil\OneDrive\Documents\lab1_github_actions_docker_email\app.py", line 41, in <module>
+    output = business_logic(a, b)
+  File "C:\Users\Pratik patil\OneDrive\Documents\lab1_github_actions_docker_email\app.py", line 20, in business_logic
+    raise ValueError("y must not be zero")
+ValueError: y must not be zero
+2026-02-12 09:42:00,500 [INFO] Program finished.
+2026-02-12 09:47:33,004 [INFO] Starting Lab 1 application...
+2026-02-12 09:47:33,004 [INFO] Running business logic...
+2026-02-12 09:47:33,004 [ERROR] Division by zero detected!
+2026-02-12 09:47:37,099 [ERROR] Critical error in business_logic
+Traceback (most recent call last):
+  File "C:\Users\Pratik patil\OneDrive\Documents\lab1_github_actions_docker_email\app.py", line 20, in business_logic
+    raise ValueError("y must not be zero")
+ValueError: y must not be zero
+2026-02-12 09:47:40,842 [ERROR] Application crashed with error:
+Traceback (most recent call last):
+  File "C:\Users\Pratik patil\OneDrive\Documents\lab1_github_actions_docker_email\app.py", line 41, in <module>
+    output = business_logic(a, b)
+  File "C:\Users\Pratik patil\OneDrive\Documents\lab1_github_actions_docker_email\app.py", line 20, in business_logic
+    raise ValueError("y must not be zero")
+ValueError: y must not be zero
+2026-02-12 09:47:45,352 [INFO] Program finished.
